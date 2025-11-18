@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéCards - TCG Pokémon</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>GAME-Freak</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#">Cartas</a></li>
+                        <li><a href="#">Decks</a></li>
+                        <li><a href="#">Acessórios</a></li>
+                        <li class="cart-icon" id="cartIcon">
+                            🛒 <span class="cart-count" id="cartCount">0</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Descubra o Mundo das Cartas Pokémon</h2>
+            <p>Encontre as cartas mais raras, monte seus decks e domine as batalhas!</p>
+            <a href="#" class="btn">Explorar Cartas</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Cartas em Destaque</h2>
+        <div class="products-grid" id="featuredProducts">
+            <div class="loading">Carregando produtos...</div>
+        </div>
+
+        <h2 class="section-title">Recomendados para Você</h2>
+        <p class="recommendation-text" id="recommendationText">Analisando suas preferências...</p>
+        <div class="products-grid" id="recommendedProducts">
+            <div class="loading">Carregando recomendações...</div>
+        </div>
+    </div>
+
+    <section class="recommendations">
+        <div class="container">
+            <h2 class="section-title">Sistema de Recomendação Inteligente</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">
+                Nosso algoritmo de machine learning analisa suas preferências e comportamento de compra para sugerir
+                cartas que combinam com seu estilo de jogo.
+            </p>
+            <div style="text-align: center;">
+                <button class="btn" id="refreshRecommendations">Atualizar Recomendações</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Itens do carrinho serão carregados via JavaScript -->
+        </div>
+        <div class="cart-total">
+            Total: R$ <span id="cartTotal">0.00</span>
+        </div>
+        <button class="btn checkout-btn" id="checkoutBtn">Finalizar Compra</button>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>GAME-Freak &copy; 2023 - Projeto Escolar de E-commerce com TCG Pokémon</p>
+            <p>Este é um projeto educacional e não está associado à The Pokémon Company.</p>
+        </div>
+    </footer>
+
+    <script src="../js/index.js"></script>
+</body>
+
+</html>
